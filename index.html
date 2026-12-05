@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Tradutor Pet (Beta) — A letra miúda da ração em bom português</title>
+  <meta name="description"
+    content="Tire foto do rótulo da ração, sachê ou petisco e entenda na hora o que vai no pote do seu cachorro ou gato. Projeto independente em versão Beta.">
+  <meta name="theme-color" content="#f6f2ea">
+  <link rel="stylesheet" href="landing.css?v=20261204_v4">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23146c43%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><circle cx=%2212%22 cy=%2214%22 r=%224%22/><circle cx=%226.5%22 cy=%229.5%22 r=%222.5%22/><circle cx=%2217.5%22 cy=%229.5%22 r=%222.5%22/><circle cx=%229%22 cy=%225.5%22 r=%222%22/><circle cx=%2215%22 cy=%225.5%22 r=%222%22/></svg>">
+</head>
+
+<body class="ed-page">
+
+  <!-- TOPO -->
+  <header class="ed-header">
+    <div class="ed-wrap ed-header-inner">
+      <a href="/" class="ed-logo">
+        <div class="ed-logo-mark">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="14" r="4"></circle>
+            <circle cx="6.5" cy="9.5" r="2.5"></circle>
+            <circle cx="17.5" cy="9.5" r="2.5"></circle>
+            <circle cx="9" cy="5.5" r="2"></circle>
+            <circle cx="15" cy="5.5" r="2"></circle>
+          </svg>
+        </div>
+        <span class="ed-logo-text">Tradutor Pet</span>
+        <span class="ed-beta-stamp">Beta</span>
+      </a>
+
+      <nav class="ed-nav">
+        <a href="#exemplo-rotulo" class="ed-nav-link">Como traduz</a>
+        <a href="#ferramentas" class="ed-nav-link">Ferramentas</a>
+        <a href="#sobre-beta" class="ed-nav-link">Versão Beta</a>
+        <a href="https://novo-pet-beta.vercel.app/#ferramentasApp" class="ed-btn-ink">Abrir App →</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO EDITORIAL -->
+  <section class="ed-hero">
+    <div class="ed-wrap">
+      <div class="ed-hero-meta">
+        <span class="ed-dot"></span>
+        <span>Versão Beta Aberta</span>
+        <span>•</span>
+        <span>Para tutores de cães e gatos</span>
+      </div>
+
+      <div class="ed-hero-grid">
+        <div>
+          <h1 class="ed-hero-title">
+            <span class="ed-title-mask"><span class="ed-rise">A letra miúda da ração,</span></span>
+            <span class="ed-title-mask"><span class="ed-rise ed-rise-2">finalmente em <em>bom português.</em></span></span>
+          </h1>
+
+          <p class="ed-hero-story">
+            Você já pegou um pacote bonito no pet shop, virou atrás para ler a lista de ingredientes e desistiu na terceira palavra? O <strong>Tradutor Pet</strong> existe para isso: você fotografa o rótulo da ração, do sachê ou do petisco e descobre o que realmente está dando para o seu bicho.
+          </p>
+
+          <div class="ed-beta-callout">
+            <strong>Um aviso sincero:</strong> este site ainda está em <strong>versão Beta</strong>. O principal já funciona direto no celular, mas ainda estou ajustando detalhes e colocando novas funções no ar toda semana.
+          </div>
+
+          <div class="ed-hero-actions">
+            <a href="https://novo-pet-beta.vercel.app/#ferramentasApp" class="ed-btn-primary">
+              <span>Testar com um rótulo agora</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#exemplo-rotulo" class="ed-btn-outline">
+              Ver exemplo na prática ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="ed-photo-wrap">
+          <div class="ed-photo-card">
+            <img src="hero-banner.jpg" alt="Tutor cuidando da alimentação do pet" class="ed-photo-img" loading="eager">
+            <div class="ed-photo-foot">
+              <span>Ração seca, sachê, lata &amp; petisco</span>
+              <span>Direto no navegador</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO INTERATIVA: RÓTULO CRU VS TRADUZIDO -->
+  <section class="ed-demo-band" id="exemplo-rotulo">
+    <div class="ed-wrap ed-demo-grid">
+      <div class="ed-demo-copy ed-reveal">
+        <span class="ed-section-label">O que a embalagem esconde</span>
+        <h2>Aperte o botão e veja a diferença.</h2>
+        <p>
+          Na frente do pacote vem escrito "Premium Especial". Atrás, tudo vem misturado em termos técnicos. É isso que o Tradutor Pet destrincha para você na hora:
+        </p>
+
+        <div class="ed-toggle-box" role="group" aria-label="Alternar visualização do rótulo">
+          <button type="button" class="ed-toggle-btn" id="btnRawLabel">Como está no pacote</button>
+          <button type="button" class="ed-toggle-btn active" id="btnTranslatedLabel">Traduzido</button>
+        </div>
+      </div>
+
+      <div class="ed-label-sheet is-translated ed-reveal" id="demoLabelSheet">
+        <div class="ed-label-header">
+          <span>Composição básica (exemplo real)</span>
+          <span id="demoSheetState">Leitura destacada</span>
+        </div>
+        <p class="ed-label-text">
+          <span class="ed-hl good">Farinha de vísceras de frango</span>, milho integral moído, farelo de glúten de milho, gordura de frango, <span class="ed-hl good">óleo de peixe refinado</span>, cloreto de sódio, <span class="ed-hl warn">antioxidantes BHA e BHT</span>, <span class="ed-hl bad">corante caramelo IV</span>.
+        </p>
+
+        <div class="ed-notes-drawer">
+          <div class="ed-note-line">
+            <span class="ed-note-pill good">BOM</span>
+            <span>Fonte animal logo no 1º ingrediente + ômega de peixe para pele e pelo.</span>
+          </div>
+          <div class="ed-note-line">
+            <span class="ed-note-pill warn">ATENÇÃO</span>
+            <span>BHA/BHT são conservantes sintéticos questionados quando usados por anos.</span>
+          </div>
+          <div class="ed-note-line">
+            <span class="ed-note-pill bad">CORTAR</span>
+            <span>Corante serve só para agradar o olho do humano; o pet não precisa disso.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÍNDICE EDITORIAL DAS 4 FERRAMENTAS -->
+  <section class="ed-tools-band" id="ferramentas">
+    <div class="ed-wrap">
+      <div class="ed-tools-head ed-reveal">
+        <div>
+          <span class="ed-section-label">Dentro do site</span>
+          <h2>Quatro ferramentas úteis no dia a dia.</h2>
+        </div>
+        <p>Clique em qualquer linha abaixo para abrir direto no sistema.</p>
+      </div>
+
+      <div class="ed-index-list">
+        <a href="https://novo-pet-beta.vercel.app/?modo=single#ferramentasApp" class="ed-index-row ed-reveal">
+          <span class="ed-row-num">01</span>
+          <div class="ed-row-title">
+            <h3>Raio-X do Rótulo</h3>
+            <span class="ed-row-tag">Foto da embalagem</span>
+          </div>
+          <p class="ed-row-desc">Aponte a câmera para os ingredientes da ração, sachê ou petisco. Mostramos o que presta, o que pesa no rim ou no estômago e se o preço faz sentido.</p>
+          <span class="ed-row-go">Abrir →</span>
+        </a>
+
+        <a href="https://novo-pet-beta.vercel.app/?modo=compare#ferramentasApp" class="ed-index-row ed-reveal">
+          <span class="ed-row-num">02</span>
+          <div class="ed-row-title">
+            <h3>Tira-Teima entre 2 Marcas</h3>
+            <span class="ed-row-tag">Comparador</span>
+          </div>
+          <p class="ed-row-desc">Em dúvida entre a ração atual e outra marca? Compare as duas lado a lado e leve o passo a passo de 7 dias para trocar sem dar dor de barriga.</p>
+          <span class="ed-row-go">Comparar →</span>
+        </a>
+
+        <a href="https://novo-pet-beta.vercel.app/?modo=calc#ferramentasApp" class="ed-index-row ed-reveal">
+          <span class="ed-row-num">03</span>
+          <div class="ed-row-title">
+            <h3>Dose Diária &amp; Sachê</h3>
+            <span class="ed-row-tag">Grátis</span>
+          </div>
+          <p class="ed-row-desc">Descubra quantos gramas dar por dia pelo peso do cão ou gato — e quanto tirar da ração seca quando oferecer sachê para não engordar à toa.</p>
+          <span class="ed-row-go">Calcular →</span>
+        </a>
+
+        <a href="https://novo-pet-beta.vercel.app/?modo=guide#ferramentasApp" class="ed-index-row ed-reveal">
+          <span class="ed-row-num">04</span>
+          <div class="ed-row-title">
+            <h3>Pode ou Não Pode?</h3>
+            <span class="ed-row-tag">35 alimentos humanos</span>
+          </div>
+          <p class="ed-row-desc">Caiu comida no chão ou bateu dúvida antes de dar uma fruta? Consulte na hora o que é liberado, o que pede moderação e o que é tóxico.</p>
+          <span class="ed-row-go">Consultar →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CADERNO DA VERSÃO BETA -->
+  <section class="ed-beta-band" id="sobre-beta">
+    <div class="ed-wrap ed-beta-layout">
+      <div class="ed-reveal">
+        <span class="ed-section-label">Sobre esta versão Beta</span>
+        <h2>Um projeto vivo, ainda em construção.</h2>
+        <p>
+          O Tradutor Pet nasceu de um problema real de tutor e ainda está em fase Beta. Tudo o que está listado acima já roda liso no navegador do celular, mas muita coisa ainda vai entrar e melhorar com o tempo.
+        </p>
+        <p>
+          Se você usar, sentir falta de alguma função ou achar que alguma explicação pode ficar mais clara, me chama direto. Quem usa no dia a dia ajuda a moldar o que vem primeiro.
+        </p>
+        <a href="https://wa.me/5519995864926?text=Ol%C3%A1%21+Testei+a+vers%C3%A3o+Beta+do+Tradutor+Pet+e+queria+dar+uma+sugest%C3%A3o%3A"
+           target="_blank" rel="noopener noreferrer" class="ed-whats-btn">
+          Mandar sugestão no WhatsApp →
+        </a>
+      </div>
+
+      <div class="ed-notebook ed-reveal">
+        <div class="ed-notebook-head">Próximas coisas que vão entrar</div>
+        <ul>
+          <li>
+            <span class="ed-check-box">EM BREVE</span>
+            <span><strong>Perfil do seu pet salvo:</strong> cadastrar peso, idade e sensibilidades para não preencher toda hora.</span>
+          </li>
+          <li>
+            <span class="ed-check-box">EM BREVE</span>
+            <span><strong>Histórico das análises:</strong> guardar todas as embalagens que você já fotografou.</span>
+          </li>
+          <li>
+            <span class="ed-check-box">NA FILA</span>
+            <span><strong>Alerta de fórmula alterada:</strong> acompanhar quando uma marca muda os ingredientes sem avisar na frente.</span>
+          </li>
+          <li>
+            <span class="ed-check-box">NA FILA</span>
+            <span><strong>Guias por idade e porte:</strong> cuidados separados para filhote, castrado e sênior.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FECHAMENTO -->
+  <section class="ed-closing ed-reveal">
+    <div class="ed-wrap">
+      <h2>Teste com o pacote que está aí na sua casa.</h2>
+      <p>Sem precisar baixar aplicativo pesado. É só abrir e apontar a câmera para o rótulo.</p>
+      <a href="https://novo-pet-beta.vercel.app/#ferramentasApp" class="ed-btn-primary">
+        <span>Entrar no Tradutor Pet</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="ed-footer">
+    <div class="ed-wrap ed-footer-inner">
+      <span>&copy; 2026 Tradutor Pet (Beta)</span>
+      <span>Conteúdo educativo baseado em normas de rotulagem (MAPA IN nº 30/2009). Não substitui médico-veterinário.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Toggle interativo do rótulo (Cru vs Traduzido)
+      const sheet = document.getElementById('demoLabelSheet');
+      const btnRaw = document.getElementById('btnRawLabel');
+      const btnTr = document.getElementById('btnTranslatedLabel');
+      const stateText = document.getElementById('demoSheetState');
+
+      function setLabelMode(translated) {
+        if (!sheet) return;
+        sheet.classList.toggle('is-translated', translated);
+        btnTr?.classList.toggle('active', translated);
+        btnRaw?.classList.toggle('active', !translated);
+        if (stateText) {
+          stateText.textContent = translated ? 'Leitura destacada' : 'Texto original do saco';
+        }
+      }
+
+      btnRaw?.addEventListener('click', () => setLabelMode(false));
+      btnTr?.addEventListener('click', () => setLabelMode(true));
+
+      // Scroll reveal discreto e fluido
+      const els = document.querySelectorAll('.ed-reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('in'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(el => io.observe(el));
+    })();
+  </script>
+
+</body>
+</html>
